@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 25% 25% 1fr;
+    gap: 10px;
+    /* padding: 10px; */
+    grid-template-areas: "header header aside section"
+                         "header header article nav"
+                         "footer footer div div";
+
+
+}
+header{
+         background-color: magenta;
+         grid-area: header;
+         background-image: url(./banner.png);
+            background-size: cover;
+         
+}
+aside{
+      background-color: palegreen;
+      grid-area: aside;
+      background-image: url(https://fantasytopics.com/wp-content/uploads/2022/06/Haikyuu-Characters-Heights-Ages-and-Birthday-Analysis.jpeg.webp);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+}
+section{
+        background-color: aqua;
+        grid-area: section;
+        background-image: url(https://img.wattpad.com/d08b40ed9e5946df2d1bcbd5e98ef072b9f014d7/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f366a75326659506b6e2d794b44413d3d2d313231333536303530392e313665356130393536306332653534383633313335393930393131302e6a7067?s=fit&w=720&h=720);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+}
+footer{
+       /* background-color: red; */
+         grid-area: footer;
+         background-image: url(https://i.ytimg.com/vi/wO8JROWK8A8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDl4YxMWAPYWbYWA3h0zdXPL-Suhw);
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+
+}
+article{
+        background-color: yellow;
+        grid-area: article;
+        background-image: url(https://imgsrv.crunchyroll.com/cdn-cgi/image/fit=contain,format=auto,quality=70,width=1200,height=675/catalog/crunchyroll/4a84863fc55f695f9393ddfce35667d0.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+}
+nav{
+      background-color: orange;
+      grid-area: nav;
+      background-image: url(https://img.wattpad.com/cbee22d2f795c24bee19486056ac1895dec99114/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f50526d7071444e4e316959566f513d3d2d313231323533343938302e313665343362363461376232626231633339383433333530373935382e6a7067?s=fit&w=720&h=720);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+}
+div{
+    background: white;
+    grid-area: div;
+    background-image: url(https://i.ytimg.com/vi/qutc3uCZuqY/maxresdefault.jpg);
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+}
+footer img{
+    object-fit: contain;
+}
