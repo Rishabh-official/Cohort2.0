@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+@font-face {
+    font-family: font;
+    src: url(./sf-pro-text_regular.woff2);
+}
+main{
+    width: 100%;
+    height: 100vh;
+    font-family: font;
+    background:#011B21;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 80px 1fr 1fr;
+    grid-template-areas: "header header header"
+                          "section section section"
+                        " div1 div2 div3";
+}
+header{
+    /* background: rebeccapurple; */
+    grid-area: header;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 20px;
+}
+nav{
+    width: 50%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    /* font-weight: bold; */
+}
+nav h5{
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    /* font-weight: bold; */
+}
+header button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: white;
+    color: rebeccapurple;
+    font-weight: bold;
+    cursor: pointer;
+}
+section{
+    /* background: tomato; */
+    grid-area: section;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    margin: 30px 0;
+}
+section h3{
+    margin-top: 60px;
+    font-size: 50px;
+    font-weight: 600;
+    color: white;
+
+}
+section p{
+    color: white;
+    margin-top: 10px;
+}
+#div1{
+    /* background: orange; */
+    grid-area: div1;
+    width: 100%;
+    /* height: 100%; */
+    
+    padding: 15px;
+}
+#div2{
+    /* background: gold; */
+    grid-area: div2;
+    width: 100%;
+    /* height: 100%; */
+    
+    padding: 15px;
+}
+#card{
+    /* width: 50%; */
+    height: 50%;
+    border-radius: 20px;
+    overflow: hidden;
+}
+img{
+    width: 100%;
+    /* height: 100%; */
+    object-fit: contain;
+    object-position: center;    
+}
+#div3{
+    /* background: limegreen; */
+    grid-area: div3;
+    width: 100%;
+  
+    padding: 15px;
+
+}
