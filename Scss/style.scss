@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+section{
+    height: 100%;
+    flex-grow: 1;
+    background-color: red;
+    border: 4px solid black;
+    background-size: cover;
+    background-position: center;
+}
+section:hover{
+    flex-grow: 3;
+    transition: flex-grow 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+section:nth-child(1){
+    background-image: url(./911.png);
+}
+section:nth-child(2){
+    background-image: url(./bmw.png);
+}
+section:nth-child(3){
+    background-image: url(./bugati.jpg);
+}
+section:nth-child(4){
+    background-image: url(./gtr.jpg);
+}
+section:nth-child(5){
+    background-image: url(./porse.jpg);
+}
