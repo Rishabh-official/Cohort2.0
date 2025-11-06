@@ -28,3 +28,36 @@
 // let name = "John Doe"; // string
 
 // let isStudent = true; // boolean
+console.log("connected!!");
+
+var a= "harsh";
+let b = "sheryians";
+const c="school"
+a= "updated";
+b= "upadted";
+// c= "updated"; // error
+
+{
+    let h = "hemant";
+
+}
+// console.log(h); // because ye black scoped hota hai let isliye aisa ho rha hai 
+
+
+let username = prompt("Enter your name:");
+alert("Welcome, " + username + "!");
+console.log("User name is: " + username);
+console.log(typeof username);
+Number(username);
+let u = parseInt(username);
+console.log(typeof u);
+
+// pronpt se jo bhi input lete hai vo string format me store hota hai 
+// to usko Number() ya parseInt() se number me convert kar skte hai
+
+// special values 
+// 1/0 = infinity 
+//  0/0 = NaN (not a number) bcz 0 ko kitni bar bhi zero se divide akr sakte hai 
+// Number("abc") = NaN  bcz abc ko number me convert nahi kar skte hai
+//  undifined + 5 = NaN bcz Number(undifined) = NaN+ anaything = NaN
+// null + 5 = 5 bcz Number(null) = 0 + 5 = 5
