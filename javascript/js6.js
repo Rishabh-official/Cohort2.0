@@ -108,13 +108,33 @@ let b = 10
 
 // c. Predict output of:
 test()
-function test() { console.log("Hello") }
+function test() {
+     console.log("Hello");
+     }
 
 // d. Try writing a function expression before initialization and call it:
 // hello() //said hello is not a function
-var hello = function() { console.log("Hi") }
+var hello = function() { 
+    console.log("Hi");
+ }
 // Write what happened and why.
+// yaha par hoisting ho raha hai kyoki var se declaration ho rha hai hello function ka to vo 2 hisso me tutega jisme hello= undefined top pe jayega and niche hia function assign hoga isliye error aayega ki hello is not a function
+// kuchh is type dikhega 
+// var hello;
+// hello(); // error
+
+hello= function() {
+    console.log("Hi");
+}
+
 
 // e. Write one sentence:
 // What gets hoisted?
+// variables created by Var keyword get hoisted.
+
 // What does not get hoisted fully?
+// variables created by let and const keyword do not get hoisted fully.
+// Function expressions do not get hoisted fully.
+// Function declarations get hoisted fully.
+// they remain in the temporal dead zone until their declaration is evaluated.
+
