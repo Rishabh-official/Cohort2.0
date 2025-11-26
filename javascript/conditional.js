@@ -112,6 +112,7 @@ for(let i= 1 ; i<16 ; i++){
      }
 }
 console.log(count);
+//  same approach by harsh bhaiya 
 
 
 // Q10. Ask user for password and print access status
@@ -125,6 +126,17 @@ if(password === user){
 }
 else console.log("Access denied");
 
+// nothing extra is done only the some error handing is dones by harsh bhaiya 
+// lets do that stufff here to 
+
+let p = "harshbhai";
+let pass = prompt("password batao");
+if(pass === null) console.error("you cancelled it");
+else{
+    pass = pass.trim();
+    if(pass === p) {console.log("matched");}
+    else{ console.log("not matched");}
+}
 // Level 2 – Slightly Tougher but Logical
 
 // Q11. Allow only 3 attempts to enter correct password
