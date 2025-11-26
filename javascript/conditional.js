@@ -1,0 +1,247 @@
+// level 1 Pure Beginner Practice
+
+// Q1. print number from 1 to 10 
+for(let i=1;i<11;i++){
+    console.log(i);
+};
+
+// Q2.Print only even number from 1 to 20
+for(let i=1;i<21;i++){
+    if(i%2===0){
+        console.log(i);
+    }
+}
+//  another method 
+
+for(let i=2;i<21;i+=2){
+    console.log(i);
+}
+
+// Q3. print number from 10 to 1
+
+for(let i=10;i>0;i--){
+    console.log(i);
+}
+
+// Q4. print the word "yes" 5 times repeat using a loop 
+
+for(let i=1;i<6;i++){
+    console.log("yes");
+}
+
+// Q5. print whether numbers from 1 to 10 are even or odd
+
+for(let i=1;i<11;i++){
+    if(i%2===0){
+        console.log(`${i} - Even`);
+    }
+    else{
+        console.log(`${i} - Odd`)
+    }
+}
+
+// Q6. Ask user for a number and say if its positive or negaative 
+
+let num = prompt("enter nay number:");
+num = parseInt(num);
+if(num%2===0 && num>0){
+    console.log("positive");
+}
+else{console.log("negative")};
+
+// string to number conversion 
+
+// parseInt()
+// Number()
+// +prompt --- trick hai 
+
+// concept
+// "                   harsh                "
+//  leading space               Trailing space
+
+// leading & trailing spaces ko hatane ke liye trim() is method ka use hota hai 
+
+
+
+// Q7. Ask user's age and check if eligible to vote 
+
+let age = prompt("age btao");
+age = parseInt(age);
+if(age>=18){
+    console.log("eligible for voting")
+}
+else{console.log("not eligible for voting")}
+
+
+
+// total prompt handing 
+
+let n =  prompt("ans do");
+if(n === null){
+    console.log("you cancelled it");
+}
+else{
+    if(n.trim()=== ""){
+        console.log("kuchh to likho");
+    }
+    else{
+        n=Number(n.trim());
+        if(isNaN(n)) {
+            console.log("number de bhai")
+        }
+        else{
+            console.log("confirm number hai ye")
+        }
+    }
+}
+
+// Assignment Questions 
+
+// Q8. print multiplication table of 5 
+
+for(let i = 1 ; i <11; i++){
+    console.log(`5 X ${i}= ${5*i}`);
+}
+
+// Q9. Count how many numbers between 1 and 15 are greater than 8
+// Loop and count conditionally.
+let count =0;
+for(let i= 1 ; i<16 ; i++){
+     if(i>8){
+        count++;    
+     }
+}
+console.log(count);
+
+
+// Q10. Ask user for password and print access status
+// Hardcoded correct password. Compare with user input.
+
+
+let password = "password";
+let user = prompt("password batao");
+if(password === user){
+    console.log("accessed")
+}
+else console.log("Access denied");
+
+// Level 2 – Slightly Tougher but Logical
+
+// Q11. Allow only 3 attempts to enter correct password
+// If user gets it right early, stop. If not → “Account locked”
+
+let count1=0;
+let a = "hello";
+let b = prompt("password btao");
+while(!(a===b)){
+       console.log("access denied");
+       count1++;
+       b = prompt("password btao");
+       if(count1===3) break;
+}
+
+// worked but wait for sir's solution too 
+
+// Q12. Ask user for words until they type “stop”. Count how many times they typed “yes”
+// Loop until "stop" is typed. Count "yes".
+let word = "stop";
+let count2=0;
+let loop =  prompt("word bata?");
+while(!(word === loop)){
+    if(loop === "yes")
+        {
+            count2++;
+        }
+    loop=prompt("word bata?");
+} 
+console.log(count2);
+
+
+// Q13. Print numbers divisible by 7 from 1 to 50
+// Use modulo % and loop
+
+for(let i=1;i<51;i++){
+    if(i%7===0){
+        console.log(i);
+    }
+}
+
+// Q14. Sum of all odd numbers from 1 to 30
+// Add only odd numbers. Print final sum.
+
+let sum = 0 ;
+for(let i = 1 ; i < 31 ; i++ ){
+    if(1%2===1){
+        sum=sum+i;
+    }
+    // console.log(sum);
+}
+console.log(sum);
+
+
+// Q15. Keep asking number until user enters an even number
+// Use while loop. Stop only if input is even.
+let number = prompt("number bta re");
+while(number%2===1){
+    number = prompt("number bta re");
+    if(number%2===0) break
+}
+
+// Q16.  Print numbers between two user inputs
+// Input start and end using prompt() → print all between.\
+
+let start = prompt("give a number");
+let end = prompt("give a number");
+if(start<end){
+    for(start;start<end;start++){
+        console.log(start);
+    }
+}
+else{
+    let start = prompt("give a number");
+let end = prompt("give a number");
+}
+
+// Q17.  Print only first 3 odd numbers from 1 to 20
+// Use loop. Stop with break after 3 odd prints.
+
+let count3 = 0;
+for(let i=1; i<21;i++){
+    if(i%2===1){
+        console.log(i);
+        count3++;
+        if(count3===3) break;
+    }
+}
+
+// Q.18  Ask user 5 numbers. Count how many are positive
+// Use loop + condition + counter.
+let counter = 0 ;
+
+for(let i=1;i<6;i++){
+    let a = prompt("numbers");
+    
+    if(a%2===0){
+        counter++;
+    }
+}
+console.log(counter);
+
+
+// Q19.ATM Simulator – Allow 3 withdrawals
+// Start with ₹1000 balance. Ask withdrawal amount 3 times.
+// If enough balance → deduct
+// Else → print “Insufficient balance
+let a1 = prompt ("enter amount");
+let balance = 10000;
+for(let i =1 ;i<3;i++){
+     a1 = prompt ("enter amount");
+    console.log(a);
+    
+}
+if(a1<balance){
+    console.log("balance duducteed");
+}
+else{
+    console.log("insufficient balance");
+}
