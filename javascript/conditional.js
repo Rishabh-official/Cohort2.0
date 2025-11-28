@@ -135,7 +135,7 @@ if(pass === null) console.error("you cancelled it");
 else{
     pass = pass.trim();
     if(pass === p) {console.log("matched");}
-    else{ console.log("not matched");}
+    else{ console.log("not matched");} 
 }
 // Level 2 – Slightly Tougher but Logical
 
@@ -154,6 +154,46 @@ while(!(a===b)){
 
 // worked but wait for sir's solution too 
 
+// better solution
+let attempts = 0;
+let khulgya = false;
+let pass1 = "harshbhai";
+
+let password1 = prompt("password batao");
+attempts++;
+if(password1 === pass1){
+    khulgya = true;
+}
+while(password1 !== pass1){
+ if(attempts === 3){
+    console.error("Account Locked");
+ }
+ password1 = prompt("password batao");
+ if(password1 === pass1){
+    khulgya = true;
+    attempts++;
+}
+}
+if(khulgya === true){console.log("Account opened");}
+
+// one more method
+
+let attempt = 0 ;
+let sahipassword = "harsh";
+let userpassword = prompt("password batao...");
+attempt++;
+
+while(attempt<3 && sahipassword !== userpassword){
+    userpassword = prompt("password batao...");
+    attempt++;
+}
+
+if(attempt === 3 && sahipassword !== userpassword){
+    console.error("Account Locked");
+}
+else{
+    console.log("done"); 
+}
 // Q12. Ask user for words until they type “stop”. Count how many times they typed “yes”
 // Loop until "stop" is typed. Count "yes".
 let word = "stop";
@@ -168,6 +208,7 @@ while(!(word === loop)){
 } 
 console.log(count2);
 
+// same approach 
 
 // Q13. Print numbers divisible by 7 from 1 to 50
 // Use modulo % and loop
@@ -177,6 +218,8 @@ for(let i=1;i<51;i++){
         console.log(i);
     }
 }
+
+// same approach
 
 // Q14. Sum of all odd numbers from 1 to 30
 // Add only odd numbers. Print final sum.
@@ -190,6 +233,8 @@ for(let i = 1 ; i < 31 ; i++ ){
 }
 console.log(sum);
 
+// same approach 
+
 
 // Q15. Keep asking number until user enters an even number
 // Use while loop. Stop only if input is even.
@@ -199,32 +244,49 @@ while(number%2===1){
     if(number%2===0) break
 }
 
+// small problem in my code here the prompt always gives string so the modulus operator is not working properly
+// correction on code
+
+let number1 = prompt("number bta re");
+number1 = Number(number1);
+if(number1%2===0) { console.log("even no. found");}
+while(number1%2===1){
+    number1 = prompt("number bta re");
+    number1 = Number(number1);
+    if(number1%2===0) break;
+}
+
 // Q16.  Print numbers between two user inputs
 // Input start and end using prompt() → print all between.\
 
-let start = prompt("give a number");
-let end = prompt("give a number");
+let start = +prompt("give a number");
+let end = +prompt("give a number");
 if(start<end){
     for(start;start<end;start++){
         console.log(start);
     }
 }
 else{
-    let start = prompt("give a number");
-let end = prompt("give a number");
+    let start = +prompt("give a number");
+let end = +prompt("give a number");
 }
+// prompt ke input jo string se number me convert karna hai jo ki kahi par nahi kiya hu mai vahi thik karna hai bas 
+// yaha trick use karta hu +prompt wala 
+
 
 // Q17.  Print only first 3 odd numbers from 1 to 20
 // Use loop. Stop with break after 3 odd prints.
 
 let count3 = 0;
 for(let i=1; i<21;i++){
+    if(count3===3) break;
     if(i%2===1){
         console.log(i);
         count3++;
-        if(count3===3) break;
+        
     }
 }
+// same
 
 // Q.18  Ask user 5 numbers. Count how many are positive
 // Use loop + condition + counter.
