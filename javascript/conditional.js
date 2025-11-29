@@ -293,9 +293,9 @@ for(let i=1; i<21;i++){
 let counter = 0 ;
 
 for(let i=1;i<6;i++){
-    let a = prompt("numbers");
+    let a = +prompt("numbers");
     
-    if(a%2===0){
+    if(a>=0){
         counter++;
     }
 }
@@ -318,4 +318,91 @@ if(a1<balance){
 }
 else{
     console.log("insufficient balance");
+}
+
+// the question said different solution because the approach is different 
+// kyoki question hi kuchh or kah rha hai maine gaalat sochkar solve kar iya hai 
+
+let balance1 = 1000;
+let flag = false;
+let counter1 = 0;
+
+while(balance1 > 0 && counter1 !== 3){
+    let withdraw = +prompt("kitna paisa wwithdraw karna hai");
+    counter++;
+    if(withdraw <= balance1) balance1 -= withdraw;
+    else{
+        flag=true;
+        break;
+    }
+}
+if(flag ===true){
+    console.log("Insufficient balance");
+}
+console.log(`Balance : ${balance1}`);
+
+
+// do while loop 
+
+//  in industry the do while loop is not used because all the work of do while loop will be done with the help of while + if all the cases and conditions are handledby this 
+// so the use of this in industry is not much 
+
+// syntax 
+
+// initialization
+// do{
+    // code
+
+    // change;
+// }
+// while(condition)
+
+
+// ex.
+ let i = 0;
+do{
+    console.log(i);
+    i++;
+}
+while(i<10);
+
+
+// Recursion in java Script 
+
+//  basically  recursion said function calling itself 
+//  ek function ka khud ko hi call karna 
+
+// ye perticular code chala dene par stack full ho jane ka ek error theow hoga kyoki yaha pe function calling ka koi end nahi hai 
+// to ye calling process chalta hi rahega rukega nahi 
+
+// function abcd(){
+//     console.log("hey");
+//     abcd();
+// }
+// abcd();
+
+// ex.
+
+function abcd(n){
+    console.log(n);
+    abcd(n-1);
+}
+abcd(5);
+
+
+// loop control statement (break ,continue)
+// break ---  loop ko break karne ke kam aata hai matlab loop se bahar aane ke kam me aata hai 
+// continue --- continue ka kam hai just alag thoda ye skip karne ke liye use karte hai jis perticular condition ke liye continue use karte hai vo condition ke liye jo bhi operation rahta hai vo skip ho jata hai 
+
+// ex. 
+
+for(let i=0;i<10;i++){
+    if(i%2===0) continue;
+    console.log(i);
+}
+// even numbers skip ho gaye 
+
+for(let i=0;i<11;i++){
+    if(i===5) continue; // 5 skip ho jayega baki sab print hoga lekin
+    console.log(i);
 }
