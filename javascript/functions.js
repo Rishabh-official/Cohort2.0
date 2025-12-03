@@ -214,3 +214,63 @@ qwer(function(){//call back function
 
 //  function abcd(a,b){}
 //  abcd(function(){},function(){});
+
+// pure function 
+// same input  =  same output 
+// koi side effect nahi hoga 
+
+
+// ex 
+let inp = 12;
+function inpu(val){
+     console.log(val + 2);
+}
+
+// yaha pe agar hum val ki value 4 bar bhi 12 denge to output to 14 hi aayega har bar chnage nahi hoga output kisi bhi bar 
+// isse bahr ka koi variable ki value effect nahi hoti haai 
+
+
+// impure function 
+
+// same input = different output ho sakta hai
+// koi na koi side effect hoga hi 
+
+let out = 12;
+
+function ou(val){
+    out=math.random() + val;
+    console.log(out);
+}
+
+// yaha pe val ki value to fix hai lekin output har bar differnt aayega kyoki math.random 0 se 1 ke bich value produce karega random jo ki har bar alag hogi so the output also changes eaach time also there is variable out there value also changed 
+
+
+// understanding scoping 
+
+// Global Scope 
+
+// ---> koi varibale global scope me likhi ho to  matlab bina kisi bracket me hogi.
+// let a= 12;
+
+// Function scope 
+
+// --> function ke ander bane varible functional scope hoga kyoki us perficular variable ka use us function ke ander hi ho pata hai bahar uska use nahi ho sakta hai 
+
+// ex
+// function abcs(){
+    // let a = 12;
+// } //variable a ki value function ke bahar accessable nhi hogi 
+
+
+// understanding clouser 
+// ek function hai jo return karta hai ek function but returing function jo hai wo present function ka  koi variable use karegaa
+
+function abcf(){
+    let a =22;
+    return function(){
+        console.log(a);
+    }
+}
+
+// har clouser ----> hof hota hai 
+
