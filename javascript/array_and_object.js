@@ -132,3 +132,55 @@ arr4.forEach((val)=>{
 // KYA NAHI KARNA HAI   
 // chat gpt se end to end project ke liye code nahi mangna hai hume apne project  ka structure kaise banega vo dekhana hai and dhere dhere ek ek part ko implement karne ki or dhyan dena hai 
 // hum ek ek part ko chat gpt se karva sakte hai lekin pura project nahi karva sakte hai vo galat hi dega 
+
+
+
+// objects
+
+// understanding what are objects in JAVA Scripts
+// ['key value pair'] 
+
+// curly {} braces me jaha key values pair hote hai vo object hota hai 
+
+// how to create objects 
+
+let obj = {};
+let obj1 = new Object();
+
+// creating OBjects , accessing properties , and nested objectss
+
+let obj2 ={
+    name:"ram",
+    class: "7th",
+    pta : "rampur",
+    age:14,
+};
+
+// accessing methods
+obj2.name; // "ram" dot method
+obj2['class']; // "7th" bracket method
+
+// deleteing 
+
+delete obj2.class; // class property is deleted
+
+// nested object
+
+let obj3 ={
+    name:"sita",
+    socials : {
+        insta :"sita_insta",
+        facebook : "sita_fb",
+    }
+};
+
+obj3.socials.facebook; // "sita_fb"
+
+// iterating over objects (for in loop )
+for (let key in obj3){
+    console.log(`key is ${key} and value is ${obj3[key]}`);
+}
+// key is name and value is sita
+// key is socials and value is [object Object]
+// Object Methods
+// Object.keys() ---> ye object ke sare keys ko ek array me convert kar deta hai
