@@ -113,3 +113,81 @@ setTimeout(function(){
 // chat gpt se kahna hao mujhe is topic ke questions karne hai basic se andvance ki or to mujhe question do 
 
 // or agar nahi bane question to direct solution nahi mangna hai tumne us question ko kitna figure out kiya usko batate huye puchhna hai ki sahi approach hai ki nahi or solutions dekhana hai 
+
+
+
+//                      LEVEL - 2
+
+
+// Q1. write a hof runTwice(fn) that takes another function and executes it two times 
+
+function runTwice(fn){
+    fn();
+    fn();
+}
+runTwice(function(){
+    console.log("jai shree ram");
+});
+
+// Q2. create one pure function that always returns the same output for given input and one impure function using a global variable 
+
+// pure function ---> ek function jo ki same arguments milne par same output de and koi side effect na de 
+
+let r =2;
+function abc(){
+    console.log(a+b);
+}
+abc(5,5);
+abc(5,5);
+
+// Impure function ----> ek function jo ki same argument pe different outputs de or side effect bhi uske karan to use bolte hai impure function 
+
+let global = 0;
+function u(){
+    global++;
+    console.log(global);
+}
+u();
+u();
+
+
+// Q3. Write a function that uses object destructureing inside paraameter to extaract and printname andd age 
+
+function na({name,age}){
+    console.log(name,age);
+}
+na({name:"ramesh",age:34});
+
+
+// Q4. demonstate the diffrence between normal functio  and arrow function when used as object methods (this issue)
+
+// this keyword ----> this keyword ek aisa keyword hai jo ki dynamic hai iski vale badal jati hai bar bar 
+
+// openly used :---> console.log(this)
+console.log(this); // ----> window
+
+// function 
+
+function rw(){
+    console.log(this); // ---> window
+}
+
+// object 
+let ob = {
+    name : "haesh",
+    func:function(){
+        console.log(this); // tends to the object
+    },
+};
+
+// arrow function ---> arrow function this ki value parent ki jo this ki value raheg vahi leta hai 
+
+let oo = {
+    name:"harsh",
+    func : function(){
+        console.log(this); // it tends to obj oo 
+    },
+    func1 : ()=>{
+        console.log(this); // it tends to the window 
+    }
+}
