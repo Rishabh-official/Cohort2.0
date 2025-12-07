@@ -191,3 +191,83 @@ let oo = {
         console.log(this); // it tends to the window 
     }
 }
+
+// object ke ander agar function ke ander function banana ho to hamesh "arrow function ka use karna chahiye" 
+// kyoki arrow function this ki value ko bind karke rakhta hai or normal function window ko targe t karne lag jata hai jo ki galat ho jata hai 
+
+// Q5. given an array of numbers . use map() to create a new array where each number is squared 
+
+let arr2 = [1,2,3,4,5,6,7,8];
+let arr3 = arr2.map(function(val){
+    return val *val ;
+});
+console.logI(arr3); // [1,2,9,16,25,36,49,64]
+
+// Q6. use filter() to get only even numbers from an array 
+
+let arr4 = arr2.filter(function(val){
+    return val%2===0;
+})
+console.log(arr4);//[2,4,6,8]
+
+// Q7. use reduce() to find the total salary from an array of numbers [1000,2000,3000,4000]
+
+let salary = [1000,2000,3000,4000];
+let sal = salary.reduce(function(acc,val){
+    return acc + val;
+},0);
+console.log(sal);
+
+// Q8. create an array of names and use some() and every() to test a condition (eg. all names longer than 3 char)
+
+let nam = ["arun","suresh","ramprakash","shyam"];
+// wrong approach
+// let ans = nam.forEach(val){
+//     val.every(function(v){
+//             return v.length>3;
+//     });
+// };
+
+// right one 
+
+let ans  = name.every(function(val){
+    return val.length>3;
+});
+console.log(ans);
+
+
+// Q9. Create an object user and test the behavior  of Object.freeze() and Object.seal() by chnaging and adding keys 
+
+let user = {
+    name : " raam",
+    age: 12,
+    email : "h@h.com",
+};
+
+// Object.freeze() :---> it is method of object jisme na naye vlue add karne deta hai or na hi existing values ko change karne deta hai
+
+// Object.seal() :----> lekin object.seal() ek chhut deta hai hai ye sirf naye values ko add nahi hone deta hai lekin purane jo existing keys hai uske values ko change karne deta hai 
+
+Object.freeze(user);
+user.name ="ramesh"; // change nahi hoga lekin seal() ke thrugh change ho sakta hai lekin naya kuchh add nahi akr sakte hai 
+
+
+// Q10. Create a nested object (user --> address --> city) and access the city name inside it .
+
+
+let bb = {
+    user : {
+        name:"harsh",
+        address : {
+            city:"bhopal"
+        },
+    },
+};
+
+bb.user.address.city;
+// or
+
+let {city} = bb.user.address;
+city;
+
+//=============================complete===============================//
