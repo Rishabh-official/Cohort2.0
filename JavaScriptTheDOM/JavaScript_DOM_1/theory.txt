@@ -1,0 +1,63 @@
+DOM - Document Object model
+    - Frontend ki JS
+:
+// DOM 4 Pillars :--
+--> selection of an element 
+--> changing HTML
+--> changing css
+--> Event listener 
+
+----> HTML ek Tree like structure banati hai 
+
+// ----> 1. Selction of an element //
+
+ek tarika hai selection ka document.queryselector but ise hamesha ek variable me contain karke rakhenge taki use kar paye 
+
+var h1 = document.queryselector('h1');
+
+--> iske through na ki HTML tags or id & classes bhi selct kar sakte hai 
+ex.   id--> '#id'
+      class --> '.class'
+
+
+// ---->2.  chnaging HTML    // 
+
+.innerHTML = '        '
+
+-->HTML Tags ko changes karne ke liye use hoga
+--> queryselctor se selected tags ke through chnages honge 
+
+ex.  var h1 = document.queryselctor('h1');
+     h1.innerHTML = "i am Batman"
+
+// ---->3.  chnaging CSS    // 
+
+--> selected element ke css kpp change karne ke liye use karte hai 
+
+--> SelectedElement.style.propertyName = value;
+--> if properly has dash (-)  between them then the cammle casing is used on that 
+
+ex.     var h1 = document.queryselctor('h1');
+     h1.innerHTML = "i am Batman";
+     h1.style.color ="red";
+
+
+// ---->4.  Event listener    // 
+
+-->Website ki harkat ko track karna 
+--> Everything JO user ake website pe kar sakta hai vahi hai EventListener
+
+----> Events ---> (case sensitive hota hai)
+                 click
+                 mousemove
+                 dblclick
+                 mouseenter
+                 keydown
+                 keyup 
+
+--> select karke by AddEventLIstener se events add karte hai 
+
+// ex   h1.AddEventLIstener('click',function(){
+    console.log('hello');
+});
+
