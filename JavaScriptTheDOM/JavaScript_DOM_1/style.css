@@ -1,0 +1,32 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+h1{
+    font-size: 200px;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+button{
+    padding: 20px 25px;
+    font-size: 40px;
+    border-radius: 15px;
+    margin: 150px;
+}
+
+#inc{
+    margin-left: 350px;
+    background-color: red;
+    color: white;
+    border: none;
+}
+
