@@ -1,0 +1,75 @@
+math.random()
+->it is a method.
+-> js the language ->console & settimeout & promises & prompt is types ke features js me exist hi nahi karta hai 
+
+ye sab feature web API ke through milte hai jo browser me working ke liye use hota hai 
+
+--:> Math.random() ek inbuild method hai jiski help se random number generate kar sakte hai 
+
+iska range 0 to 1 hota hai ye points me value deta hai 
+
+iske jitna bhi multiple karte itna range ban jata hai 
+
+Math.floor--> ye value ko floor karne ke liye use hota hai 
+
+Single line code :---
+
+var a = Math.floor(Math.random()*100) -----> ye 0 se 100 tak ke random numbers dega 
+
+//////color theory///////
+
+RGB in 3 color se milkar banta hai 
+iska range 0 se 255 hota hai iske 3 ke alag alag value se alag alag colors bante hai 
+
+
+
+button.hover ---> hover karne par action perform hota hai 
+button.active{
+    scale : 0.98;
+}
+----> ye action hone par perform hota hai matlab button ko click karne per perform hoga  ye wala .scale isse 
+
+
+/// randomly accessing the values from Array by Math.random() method
+var arr = ['ram','ramesh','ramprakash','rameshwar','raju','rahul','rituraj','ritik'];
+
+console.log(arr[Math.floor(Math.random)*arr.length]);
+
+////Array Of Object //////
+
+var arr = [
+    {
+        team : 'CSK',
+        primary : 'yellow',
+        secandary : 'blue',
+    },
+    {
+        team : 'RCB',
+        primary : 'Red',
+        secandary : 'black',
+    },
+    {
+        team : 'KKR',
+        primary : 'Purple',
+        secandary : 'Gold',
+    },
+    {
+        team : 'MI',
+        primary : 'blue',
+        secandary : 'gold',
+    }
+];
+
+var a = Math.floor(Math.random()*arr.length);
+console.log(arr[a]);
+
+button.addEventListener('click',function(){
+    h1.innerHTML = arr[a].team;
+    main.style.backgroundColor = arr[a].primary;
+    box.style.backgroundColor = arr[a].secandary;
+});
+
+
+*********************************Task***********************************
+
+IPL Winner Team Pridiction Game 

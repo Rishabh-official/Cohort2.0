@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 30px;
+}
+#main>h1{
+    font-size: 5vw;
+}
+#box{
+    width: 300px;
+    height: 300px;
+    gap: 40px;
+    background-color: blue;
+    padding: 40px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+#box h1{
+    font-size: 80px;
+}
+#box h2{
+    font-size: 50px;
+}
+#box h4{
+    font-size: 30px;
+}
+button{
+    padding: 10px 12px ;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+}
+button:active{
+    scale: 0.98;
+}
