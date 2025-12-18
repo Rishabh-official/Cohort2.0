@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    font-family: font;
+    background-color: black;
+}
+@font-face {
+    font-family: font;
+    src: url(../../Fonts/FredokaOne-Regular.otf);
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    z-index: 9;
+    letter-spacing: 10px;
+    font-size: 5vw;
+    /* box-shadow : "4px 4px 12px rgba(0,0,0,0.4)"; */
+    filter:blur(1px);
+    color: rgb(255, 255, 255);
+}
